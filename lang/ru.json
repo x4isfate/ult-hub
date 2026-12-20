@@ -45,10 +45,10 @@
   "ULTHUB.Panel.Notes.Open": "Открыть на GitHub",
 
   "ULTHUB.Panel.Update.Title": "Обновление до {version}",
-  "ULTHUB.Panel.Update.Why": "Foundry устанавливает и обновляет модули только на экране Setup, а не внутри запущенного мира. Короткий путь:",
+  "ULTHUB.Panel.Update.Why": "Foundry устанавливает и обновляет модули только на экране Setup, а не внутри запущенного мира.",
   "ULTHUB.Panel.Update.Step1": "Вернитесь на экран Setup (в боковой панели, во вкладке настроек игры).",
   "ULTHUB.Panel.Update.Step2": "Откройте список модулей (Add-on Modules) и найдите в нём этот модуль.",
-  "ULTHUB.Panel.Update.Step3": "Нажмите «Обновить» (Update) рядом с ним — если ничего не предлагается, сначала проверьте наличие обновлений, — затем снова запустите мир.",
+  "ULTHUB.Panel.Update.Step3": "Нажмите «Обновить» (Update) рядом с ним и снова запустите мир. Если кнопки нет, сначала проверьте обновления.",
 
   "ULTHUB.Panel.Install.Title": "Установка модуля",
   "ULTHUB.Panel.Install.ManifestLabel": "Ссылка на манифест",
